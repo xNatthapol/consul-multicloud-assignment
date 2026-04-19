@@ -9,7 +9,7 @@ variable public_subnet_cidr_blocks {
 }
 
 variable k8s_version {
-    default = "1.27"
+    default = "1.30"
 }
 
 variable k8s_cluster_name {
@@ -17,10 +17,15 @@ variable k8s_cluster_name {
 }
 
 variable aws_region {
-  default = "eu-central-1"
+  default = "ap-southeast-1"
 }
 
-variable aws_access_key_id {}
-variable aws_secret_access_key {}
+variable aws_access_key_id {
+  default = "YOUR_AWS_ACCESS_KEY_ID"
+}
+
+variable aws_secret_access_key {
+  default = "YOUR_AWS_SECRET_ACCESS_KEY"
+}
 
 

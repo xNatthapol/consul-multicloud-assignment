@@ -64,10 +64,10 @@ module "eks" {
   eks_managed_node_groups = {
     dev = {
       min_size     = 1
-      max_size     = 3
-      desired_size = 3
+      max_size     = 8
+      desired_size = 8
 
-      instance_types = ["t2.small"]
+      instance_types = ["t3.micro"]
 
       # add permission for ebs storage creation for Consul
       iam_role_additional_policies = {
